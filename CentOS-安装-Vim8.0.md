@@ -1,1 +1,3 @@
-test
+按照我安装的时间线来讲：
+1.参考[Linux升级Vim 8.0如虎添翼](http://www.linuxprobe.com/vim8-0-linux.html)安装，结束之后查看vim版本还是7.4
+2.询问大神面授机宜，应当安装在~/usr/local/下面，避免与原vim冲突，事实证明没啥用……
